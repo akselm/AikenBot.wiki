@@ -50,8 +50,8 @@ There are only two events, ChatPersonalMessageEvent and ChatGroupMessageEvent. I
         event.getMessage().reply("Hi, I'm the test bot!");
     }
 
-You also need a @Subscribe annotation above the method. 
-Thirdly, you need to register your class as an event listener. You must do this in the onEnable() method provided by the plugin so that it's not registered before the event bus is created.
+You need a @Subscribe annotation above the method. 
+You also need to register your class as an event listener. You must do this in the onEnable() method provided by the plugin so that it's not registered before the event bus is created.
 
     public void onEnable(){
         AikenBot.registerListener(this);
