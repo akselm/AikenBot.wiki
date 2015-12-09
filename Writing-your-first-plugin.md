@@ -97,7 +97,7 @@ You may end up using maven or ant or another compiler, but anything will work, a
 main.txt must be a file with **only one** line written in it, the path to your main class.
 
 For example, if your main class was called `MyAwesomePlugin`, and your package was `code.aksel.plugins`, your main.txt would consist of the one line:
-     code.aksel.plugins.MyAwesomePlugin
+     `code.aksel.plugins.MyAwesomePlugin`
 
 ##Running
 
