@@ -94,10 +94,10 @@ Javadocs do not exist right now for the ChatMessage object that event.getMessage
 You may end up using maven or ant or another compiler, but anything will work, as long as the jar has all of your classes, and main.txt in the root directory of the jar file. 
 
 ###main.txt
-main.txt must be a file with **only** one thing written in it, the path to your main class.
+main.txt must be a file with **only one** line written in it, the path to your main class.
 
 For example, if your main class was called `MyAwesomePlugin`, and your package was `code.aksel.plugins`, your main.txt would consist of the one line:
-    code.aksel.plugins.MyAwesomePlugin
+     code.aksel.plugins.MyAwesomePlugin
 
 ##Running
 
