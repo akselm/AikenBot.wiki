@@ -34,7 +34,7 @@ You need to add both guava.jar and AikenBot.jar as libraries for your plugin to 
      
        @Override
        public void onEnable(){
-          System.out.println("My awesome plugin enabled!");
+          System.out.println("My awesome plugin is now enabled!");
        }
     }
 
@@ -79,7 +79,7 @@ Javadocs do not exist right now for the ChatMessage object that event.getMessage
      
        @Override
        public void onEnable(){
-          System.out.println("My awesome plugin enabled!");
+          System.out.println("My awesome plugin is now enabled!");
           AikenBot.registerListener(this);
        }
 
