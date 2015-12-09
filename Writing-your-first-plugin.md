@@ -5,19 +5,6 @@ Prerequisites:
 * Downloaded aikenbot api jar file
 * Downloaded guava jar file
 
-###Structure of an AikenBot application:
-
-    + bot-plugins
-         | ---------ExamplePlugin.jar
-         | ---------AnotherPluginLoaded.jar
-         | ---------AllJarsHereAreLoaded.jar
-    +  lib
-         | ---------guava.jar
-         | ---------otherNecessaryLibs.jar
-    |  AikenBot.jar
-    |  AikenBotImplementation.jar`
-
-This varies depending on the implementation. The structure here resembles the skype implementation.
 
 ###Structure of an AikenBot plugin:
 
